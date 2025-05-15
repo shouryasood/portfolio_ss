@@ -1,0 +1,930 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>SS_Portfolio</title>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>MyPortfolio</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<meta name="author" content="" />
+        <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+	<script>
+	$(document).ready(function() {
+	  $('.js-ss-nav-toggle').click(function() {
+	    $('#navbar').toggleClass('active');
+	  });
+	});
+	</script>
+
+  <!-- Facebook and Twitter integration -->
+	<meta property="og:title" content=""/>
+	<meta property="og:image" content=""/>
+	<meta property="og:url" content=""/>
+	<meta property="og:site_name" content=""/>
+	<meta property="og:description" content=""/>
+	<meta name="twitter:title" content="" />
+	<meta name="twitter:image" content="" />
+	<meta name="twitter:url" content="" />
+	<meta name="twitter:card" content="" />
+
+	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+	<link rel="shortcut icon" href="favicon.ico">
+
+	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
+	
+	<!-- Animate.css -->
+	<link rel="stylesheet" href="css/animate.css">
+	<!-- Icomoon Icon Fonts-->
+	<link rel="stylesheet" href="css/icomoon.css">
+	<!-- Bootstrap  -->
+	<link rel="stylesheet" href="css/bootstrap.css">
+	<!-- Flexslider  -->
+	<link rel="stylesheet" href="css/flexslider.css">
+	<!-- Flaticons  -->
+	<link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
+	<!-- Owl Carousel -->
+	<link rel="stylesheet" href="css/owl.carousel.min.css">
+	<link rel="stylesheet" href="css/owl.theme.default.min.css">
+	<!-- Theme style  -->
+	<link rel="stylesheet" href="css/style.css">
+
+	<!-- Modernizr JS -->
+	<script src="js/modernizr-2.6.2.min.js"></script>
+
+	</head>
+	<body>
+	<div id="ss-page " >
+		<div class="container-wrap">
+		<a href="#" class="js-ss-nav-toggle ss-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"><i></i></a>
+		<aside id="ss-aside" role="complementary" class="border js-fullheight">
+			<div class="text-center">
+				<div class="author-img" style="background-image: url(images/about.jpg);"></div>
+				<h1 id="ss-logo"><a href="index.html">Shourya Sood</a></h1>
+				<span class="position"><a href="http://www.linkedln.com/in/shouryasood" style="color:#fff;">DevOps | Cloud | Automation </a>India</span>
+			</div>
+			<nav id="ss-main-menu" role="navigation" class="navbar">
+				<div id="navbar" class="collapse">
+					<ul>
+						<li class="active"><a href="#" data-nav-section="home" style="color:#fff;">Home</a></li>
+						<li><a href="#" data-nav-section="about" style="color:#fff;">About</a></li>
+						<li><a href="#" data-nav-section="services" style="color:#fff;">Services</a></li>
+						<li><a href="#" data-nav-section="skills" style="color:#fff;">Skills</a></li>
+						<li><a href="#" data-nav-section="education" style="color:#fff;">Education</a></li>
+						<li><a href="#" data-nav-section="experience" style="color:#fff;">Experience</a></li>
+						<li><a href="#" data-nav-section="work" style="color:#fff;">Work</a></li>
+						<li><a href="#" data-nav-section="blog" style="color:#fff;">Certifications</a></li> 
+						<li><a href="#" data-nav-section="contact" style="color:#fff;">Contact</a></li>
+					</ul>
+				</div>
+				<div class="ss-footer">
+					<ul>
+						<li><a href="https://www.instagram.com/shouryasood/" target="_blank" style="color:#fff;"><i class="icon-instagram"></i></a></li>
+						<li><a href="https://www.linkedin.com/in/shouryasood/" target="_blank" style="color:#fff;"><i class="icon-linkedin2"></i></a></li>
+					</ul>
+				</div>
+			</nav>
+
+			
+
+		</aside>
+
+		<div id="ss-main">
+			<section id="ss-hero" class="js-fullheight" data-section="home">
+				<div class="js-fullheight">
+					<ul class="slides">
+				   	
+						<!-- <li style="background-image: url(images/img_bg_1.jpg);"> -->
+				   		<div class="overlay">
+							<div class="container-fluid">
+								<div class="row">
+									<div class="c  slider-text">
+										<div class=" ">
+											<div class="hire">
+												<h1>Hi! <br>I'm Shourya</h1>
+												<h2>Cloud Automation/DevOps Engineer ! </h2>
+													<p><a class="btn btn-primary btn-learn" href="/images/resume.pdf" target="_blank">Download CV<a href="/images/resume.pdf" target="_blank" style="color: #fff;" download> <i class="icon-download4"></i></a></a> </p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						
+				  	</ul>
+			  	</div>
+			</section>
+
+			<section class="ss-about" data-section="about">
+				<div class="ss-narrow-content">
+					<div class="row">
+						<div class="col-md-12">
+							<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
+								<div class="col-md-12">
+									<div class="about-desc">
+										<span class="heading-meta">Who Am I?</span>
+										<h2 class="ss-heading">Introduction</h2>
+										<p><strong>Hi I'm Shourya Sood</strong> I’m a seasoned Sr. DevOps/Cloud Engineer with over 4.7 years of experience in automating CI/CD pipelines, provisioning cloud infrastructure, and managing cross-cloud deployments on Azure, GCP, and AWS. Proficient in Terraform, Jenkins, Docker, Kubernetes, and Python, I excel at optimizing operational efficiency through automation and best practices. My certifications, including HashiCorp Terraform Associate and GCP Professional DevOps Engineer, underscore my expertise in delivering scalable, reliable solutions.
+										<br><br>My career highlights include leading infrastructure migrations, automating deployments to AKS and GKE, and reducing provisioning times by 60%. Recognized with client appreciations in 2022 and 2023, I combine technical prowess with a passion for innovation, ensuring seamless cloud operations and robust DevOps workflows.
+									 </p>
+									</div>
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
+									<div class="services color-1">
+										<span class="icon2"><i class="icon-bulb"></i></span>
+										<h3>Automation</h3>
+									</div>
+								</div>
+								<div class="col-md-3 animate-box" data-animate-effect="fadeInRight">
+									<div class="services color-2">
+										<span class="icon2"><i class="icon-globe-outline"></i></span>
+										<h3>Cloud</h3>
+									</div>
+								</div>
+								<div class="col-md-3 animate-box" data-animate-effect="fadeInTop">
+									<div class="services color-3">
+										<span class="icon2"><i class="icon-data"></i></span>
+										<h3>Migrations</h3>
+									</div>
+								</div>
+								<div class="col-md-3 animate-box" data-animate-effect="fadeInBottom">
+									<div class="services color-4">
+										<span class="icon2"><i class="icon-phone3"></i></span>
+										<h3>DevOps</h3>
+									</div>
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
+									<div class="hire">
+										<h1>I am happy to tell you that 23+ projects<br> are done sucessfully by me!</h1>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+
+			
+			<section class="ss-services" data-section="services">
+				<div class="ss-narrow-content">
+					<div class="row">
+						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+							<span class="heading-meta">What I do?</span>
+							<h2 class="ss-heading">Here are some of my expertise</h2>
+						</div>
+					</div>
+					<div class="row row-pt-md">
+						<div class="col-md-4 text-center animate-box">
+							<div class="services color-1">
+								<span class="icon">
+									<i class="icon-bulb"></i>
+								</span>
+								<div class="desc">
+									<h3>Automation</h3>
+									<p>Using tools like Terraform, Terragrunt, Ansible, Python, Bash, Jenkins etc.</p>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-4 text-center animate-box">
+							<div class="services color-2">
+								<span class="icon">
+									<i class="icon-data"></i>
+								</span>
+								<div class="desc">
+									<h3>Migrations</h3>
+									<p>AWS to GCP migrations, cross-cloud deployments, hybrid cloud setups</p>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-4 text-center animate-box">
+							<div class="services color-3">
+								<span class="icon">
+									<i class="icon-phone3"></i>
+								</span>
+								<div class="desc">
+									<h3>Operating Systems</h3>
+									<p>Knowledge of Linux (Debian, CentOS, Ubuntu), Windows Server.</p>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-4 text-center animate-box">
+							<div class="services color-4">
+								<span class="icon">
+									<i class="icon-layers2"></i>
+								</span>
+								<div class="desc">
+									<h3>CI/CD</h3>
+									<p>Implemented Github and Jenkins to automate CI/CD part.</p>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-4 text-center animate-box">
+							<div class="services color-5">
+								<span class="icon">
+									<i class="icon-data"></i>
+								</span>
+								<div class="desc">
+									<h3>Containerization</h3>
+									<p>Creating microservice architecure using Docker, Kubernetes (AKS, GKE, EKS), Helm, microservice architecture.</p>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-4 text-center animate-box">
+							<div class="services color-6">
+								<span class="icon">
+									<i class="icon-phone3"></i>
+								</span>
+								<div class="desc">
+									<h3>Networking</h3>
+									<p>Knowledge of VPCs, subnets, VPNs, DNS, tunneling, load balancers, network policies.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			
+			<div id="ss-counter" class="ss-counters" style="background-image: url(images/cover_bg_1.jpg);" data-stellar-background-ratio="0.5">
+				<div class="overlay"></div>
+				<div class="ss-narrow-content">
+					<div class="row">
+					</div>
+					<div class="row">
+						<div class="col-md-3 text-center animate-box">
+							<span class="ss-counter js-counter" data-from="0" data-to="9" data-speed="2000" data-refresh-interval="35"></span>
+							<span class="ss-counter-label">Appreciations</span>
+						</div>
+						<div class="col-md-3 text-center animate-box">
+							<span class="ss-counter js-counter" data-from="0" data-to="23" data-speed="2000" data-refresh-interval="35"></span>
+							<span class="ss-counter-label">Projects</span>
+						</div>
+						<div class="col-md-3 text-center animate-box">
+							<span class="ss-counter js-counter" data-from="0" data-to="3" data-speed="2000" data-refresh-interval="35"></span>
+							<span class="ss-counter-label">Experience</span>
+						</div>
+						<div class="col-md-3 text-center animate-box">
+							<span class="ss-counter js-counter" data-from="0" data-to="5" data-speed="2000" data-refresh-interval="35"></span>
+							<span class="ss-counter-label">Certifications</span>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<section class="ss-skills" data-section="skills">
+				<div class="ss-narrow-content">
+					<div class="row">
+						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+							<span class="heading-meta">My Specialty</span>
+							<h2 class="ss-heading animate-box">My Skills</h2>
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
+							<p>I have 3 years of experience as an Automation Engineer using Terraform with GCP and Azure. Cloud computing is my forte. Scripting and Front-End with basic Back-End development are my hobbies.<br><br> Have a look at my skills below :- </p>
+						</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="progress-wrap">
+								<h3>Cloud - GCP, AWS, Azure</h3>
+								<div class="progress">
+								 	<div class="progress-bar color-1" role="progressbar" aria-valuenow="90"
+								  	aria-valuemin="0" aria-valuemax="100" style="width:75%">
+								    <span>90%</span>
+								  	</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
+							<div class="progress-wrap">
+								<h3>OS - Linux, Windows Server</h3>
+								<div class="progress">
+								 	<div class="progress-bar color-2" role="progressbar" aria-valuenow="60"
+								  	aria-valuemin="0" aria-valuemax="100" style="width:60%">
+								    <span>60%</span>
+								  	</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="progress-wrap">
+								<h3>Automation - Terraform, Ansible, Packer</h3>
+								<div class="progress">
+								 	<div class="progress-bar color-3" role="progressbar" aria-valuenow="98"
+								  	aria-valuemin="0" aria-valuemax="100" style="width:85%">
+								    <span>98%</span>
+								  	</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
+							<div class="progress-wrap">
+								<h3>Containerization - Docker, Kubernetes (AKS, GKE, EKS), Helm</h3>
+								<div class="progress">
+								 	<div class="progress-bar color-4" role="progressbar" aria-valuenow="70"
+								  	aria-valuemin="0" aria-valuemax="100" style="width:90%">
+								    <span>70%</span>
+								  	</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
+							<div class="progress-wrap">
+								<h3>Networking - VPCs, subnets, VPNs, DNS, tunneling, load balancers, network policies</h3>
+								<div class="progress">
+								 	<div class="progress-bar color-6" role="progressbar" aria-valuenow="80"
+								  	aria-valuemin="0" aria-valuemax="100" style="width:80%">
+								    <span>80%</span>
+								  	</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="progress-wrap">
+								<h3>Language - Python, JS, Scripting</h3>
+								<div class="progress">
+								 	<div class="progress-bar color-5" role="progressbar" aria-valuenow="70"
+								  	aria-valuemin="0" aria-valuemax="100" style="width:75%">
+								    <span>75%</span>
+								  	</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="ss-education" data-section="education">
+				<div class="ss-narrow-content">
+					<div class="row">
+						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+							<span class="heading-meta">Institutes I've been to</span>
+							<h2 class="ss-heading animate-box">Education</h2>
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
+							<div class="fancy-collapse-panel">
+								<div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
+									<div class="panel panel-default">
+									    <div class="panel-heading" role="tab" id="headingOne">
+									        <h4 class="panel-title">
+									            <a data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true" aria-controls="collapseOne">Masters in Computer Applications
+									            </a>
+									        </h4>
+									    </div>
+									    <div id="collapseOne" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="headingOne">
+									         <div class="panel-body">
+									            <div class="row">
+										      		<div class="col-md-6">
+										      			<p>Pursued MCA from Mumbai Educational Trust's Institute of Computer Science under Mumbai University. </p>
+														<br><b><i>[ 2020 ]</i></b>
+										      		</div>
+										      		<div class="col-md-6">
+										      			<p>CGPA - 6.61</p>
+										      		</div>
+										      	</div>
+									         </div>
+									    </div>
+									</div>
+									<div class="panel panel-default">
+									    <div class="panel-heading" role="tab" id="headingTwo">
+									        <h4 class="panel-title">
+									            <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Bachelor's of Computer Applications
+									            </a>
+									        </h4>
+									    </div>
+									    <div id="collapseTwo" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
+											<div class="panel-body">
+									            <div class="row">
+										      		<div class="col-md-6">
+										      			<p>Pursued BCA from Dayanand Anglo Vedic (DAV) College in Sector-10, Chandigarh, under Punjab University. </p>
+														  <br><b><i>[ 2017 ]</i></b>
+													</div>
+										      		<div class="col-md-6">
+										      			<p>CGPA - 6.36</p>
+										      		</div>
+										      	</div>
+									         </div>
+									    </div>
+									</div>
+									<div class="panel panel-default">
+									    <div class="panel-heading" role="tab" id="headingThree">
+									        <h4 class="panel-title">
+									            <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">HSC - 11th and 12th
+									            </a>
+									        </h4>
+									    </div>
+									    <div id="collapseThree" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingThree">
+											<div class="panel-body">
+									            <div class="row">
+										      		<div class="col-md-6">
+										      			<p>High School Education is from Bhartiya Vidyapeeth, Baijnath with major in Non Medical Sciences.</p>
+														  <br><b><i>[ 2014 ]</i></b>
+										      		</div>
+										      		<div class="col-md-6">
+										      			<p>Percentage - 78.40%</p>
+										      		</div>
+										      	</div>
+									         </div>
+									    </div>
+									</div>
+
+									<div class="panel panel-default">
+									    <div class="panel-heading" role="tab" id="headingFour">
+									        <h4 class="panel-title">
+									            <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseFour" aria-expanded="false" aria-controls="collapseFour">SSC - Till 10th
+									            </a>
+									        </h4>
+									    </div>
+									    <div id="collapseFour" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingFour">
+											<div class="panel-body">
+									            <div class="row">
+										      		<div class="col-md-6">
+										      			<p>I have completed my SSC Education from Mount Carmel School, Baijnath. </p>
+														  <br><b><i>[ 2012 ]</i></b>
+										      		</div>
+										      		<div class="col-md-6">
+										      			<p>Percentage - 74.29%</p>
+										      		</div>
+										      	</div>
+									         </div>
+									    </div>
+									</div>
+
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="ss-experience" data-section="experience">
+				<div class="ss-narrow-content">
+					<div class="row">
+						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+							<span class="heading-meta">My Career</span>
+							<h2 class="ss-heading animate-box">Work Experience</h2>
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-md-12">
+				         <div class="timeline-centered">
+
+							<article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
+					            <div class="timeline-entry-inner">
+
+					               <div class="timeline-icon color-1">
+					                  <i class="icon-pen2"></i>
+					               </div>
+
+					               <div class="timeline-label">
+					                  <h2><a href="#">Kronos Solutions India Pvt. Ltd.</a> <span>Jul 2024 - Apr 2025</span></h2>
+					                  <p><b>Sr. DevOps Automation Engineer</b> - In the first year of my experience I was interoduced to GCP and Azure later on I started working on Iaas, PaaS and SaaS solutions and integrating them together. I have done some projects on implementing CI/CD to make Cloud Infra and using it all with Github, Azure Devops etc hense, automating entire processes. </p>
+					               </div>
+					            </div>
+					         </article>
+
+					         <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
+					            <div class="timeline-entry-inner">
+
+					               <div class="timeline-icon color-1">
+					                  <i class="icon-pen2"></i>
+					               </div>
+
+					               <div class="timeline-label">
+					                  <h2><a href="#">Motherson Technology Services Ltd.</a> <span>Jan 2021 - Jul 2024</span></h2>
+					                  <p><b>Cloud/DevOps Engineer</b> - In the first year of my experience I was interoduced to GCP and Azure later on I started working on Iaas, PaaS and SaaS solutions and integrating them together. I have done some projects on implementing CI/CD to make Cloud Infra and using it all with Github, Azure Devops etc hense, automating entire processes. </p>
+					               </div>
+					            </div>
+					         </article>
+
+					         <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
+					            <div class="timeline-entry-inner">
+					               <div class="timeline-icon color-3">
+					                  <i class="icon-pen2"></i>
+					               </div>
+					               <div class="timeline-label">
+					               	<h2><a href="#">Abacasys</a> <span>Jan 2020 - Aug 2020</span></h2>
+					                  <p><b>Internship</b> - I have done internship in Abacasys, Chandigarh. Here I learned about team work, actual technical deployments and corporate culture.</p>
+					               </div>
+					            </div>
+							</article>
+					      </div>
+					   </div>
+				   </div>
+				</div>
+			</section>
+<!-- //--------------------------------------------------------------------------------------------------------------- -->
+			<section class="ss-work" data-section="work">
+				<div class="ss-narrow-content">
+					<div class="row">
+						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+							<span class="heading-meta">See my Work</span>
+							<h2 class="ss-heading animate-box">Recent Work</h2>
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="project" style="background-image: url(images/img-1.jpg);">
+								<div class="desc">
+									<div class="con">
+										<h3><a href="#">CI/CD Pipeline - 1</a></h3>
+										<span>Tech Stack Used - GitHub, Terraform, Azure Cloud, Github Actions</span>
+										<p class="icon">
+											<span><a href="https://github.com/shouryasood/DevOpsPipeline/blob/main/Readme.md" target="_blank"><i class="icon-share3"></i></a></span>
+											
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						
+
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="project" style="background-image: url(images/img-2.png);">
+								<div class="desc">
+									<div class="con">
+										<h3><a href="#">CI/CD Pipeline - 2</a></h3>
+										<span>Tech Stack Used - GitHub, Terraform, AWS, Circle CI</span>
+										<p class="icon">
+											<span><a href="https://github.com/shouryasood/learn-terraform-circleci/blob/main/README.md" target="_blank"><i class="icon-share3"></i></a></span>
+											
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="project" style="background-image: url(images/img-3.jpg);">
+								<div class="desc">
+									<div class="con">
+										<h3><a href="#">CI/CD Pipeline - 3</a></h3>
+										<span>Tech Stack Used - Github, Jenkins, Ansible, Docker, Kubernetes</span>
+										<p class="icon">
+											<span><a href="https://github.com/shouryasood/DevOpsPipeline/blob/main/Readme.md" target="_blank"><i class="icon-share3"></i></a></span>
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="project" style="background-image: url(images/img-az.png);">
+								<div class="desc">
+									<div class="con">
+										<h3><a href="#">Azure - SLA Calculator</a></h3>
+										<span>Tech Stack Used - Azure, Python [Tkinter]</span>
+										<p class="icon">
+											<span><a href="https://github.com/shouryasood/AzureSLACalculator" target="_blank"><i class="icon-share3"></i></a></span>
+											
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="project" style="background-image: url(images/img-4.jpg);">
+								<div class="desc">
+									<div class="con">
+										<h3><a href="#">Project - MCOT</a></h3>
+										<span>Tech Stack Used - GCP, Python, Terraform, Jenkins</span>
+										<!-- <p class="icon">
+											<span><a href="#" target="_blank"><i class="icon-share3"></i></a></span>
+										</p> -->
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="project" style="background-image: url(images/img-5.jpg);">
+								<div class="desc">
+									<div class="con">
+										<h3><a href="#">Project - SMR</a></h3>
+										<span>Tech Stack Used - GCP, Python </span>
+										<!-- <p class="icon">
+											<span><a href="#" target="_blank"><i class="icon-share3"></i></a></span>
+										</p> -->
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="project" style="background-image: url(images/img-6.jpg);">
+								<div class="desc">
+									<div class="con">
+										<h3><a href="#">Project - Udchalo + Migration</a></h3>
+										<span>Tech Stack Used - AWS, GCP, Python, OpenSearch, IaaS, IaC - Terraform</span>
+										<!-- <p class="icon">
+											<span><a href="#" target="_blank"><i class="icon-share3"></i></a></span>
+										</p> -->
+									</div>
+								</div>
+							</div>
+						</div> 
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="project" style="background-image: url(images/img-7.jpg);">
+								<div class="desc">
+									<div class="con">
+										<h3><a href="#">Project - AMNS</a></h3>
+										<span>Tech Stack Used - Terraform, GCP, IaaS Services</span>
+										<!-- <p class="icon">
+											<span><a href="#" target="_blank"><i class="icon-share3"></i></a></span>
+										</p> -->
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="project" style="background-image: url(images/img-8.jpg);">
+								<div class="desc">
+									<div class="con">
+										<h3><a href="#">Billing Calculator - GCP</a></h3>
+										<span>Tech Stack Used - GCP API, Python, Excel</span>
+										<p class="icon">
+											<span><a href="https://github.com/shouryasood/GCPBillingCalculator.git" target="_blank"><i class="icon-share3"></i></a></span>
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<!-- <div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="project" style="background-image: url(images/img-9.jpg);">
+								<div class="desc">
+									<div class="con">
+										<h3><a href="#">Hub Spoke Arcitecture</a></h3>
+										<span>Tech Stack Used - Azure, Terraform, Python, Jenkins</span>
+										<p class="icon">
+											<span><a href="#" target="_blank"><i class="icon-share3"></i></a></span>
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="project" style="background-image: url(images/img-10.jpg);">
+								<div class="desc">
+									<div class="con">
+										<h3><a href="#">ABC Architecture</a></h3>
+										<span>Tech Stack Used - Docker, Kubernetes, Azure</span>
+										<p class="icon">
+											<span><a href="#" target="_blank"><i class="icon-share3"></i></a></span>
+										</p>
+									</div>
+								</div>
+							</div>
+						</div> -->
+						
+
+						</div>		
+					</div>
+				</div>
+			</section>
+<!-- //--------------------------------------------------------------------------------------------------------------- -->
+			<section class="ss-blog" data-section="blog">
+				<div class="ss-narrow-content">
+					<div class="row">
+						<div class="col-md-3">
+
+						</div>
+						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+							<span class="heading-meta">Know about</span>
+							<h2 class="ss-heading">My Certifications</h2>
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-md-3 ">
+
+						</div>
+						<div class="col-md-4 col-sm-6 " >
+							<div class="flip-card">
+								<div class="flip-card-inner">
+								  <div class="flip-card-front">
+									<img src="images/cert1.png" alt="ACE" style="width:300px;height:300px;">
+								  </div>
+								  <div class="flip-card-back">
+									<h1>Google Certified</h1> 
+									<p>Associate Cloud Engineer</p> 
+									<p><a class="btn btn-primary btn-learn" href="https://www.credential.net/64e0d456-01c3-42c6-b58f-fbebcc10948f" target="_blank">Link</a> </p>
+								  </div>
+								</div>
+							  </div>
+						</div>
+						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInRight">
+							<div class="flip-card">
+								<div class="flip-card-inner">
+								  <div class="flip-card-front">
+									<img src="images/cert2.png" alt="PCA" style="width:300px;height:300px;">
+								  </div>
+								  <div class="flip-card-back">
+									<h1>Google Certified</h1> 
+									<p>Professional Cloud Architect</p> 
+									<p><a class="btn btn-primary btn-learn" href="https://www.credential.net/dfbcd765-7555-412d-97ab-1a0514fbba2e?key=4ce26abecc69c512f6c8a2d8bb751c2162833271f260cbf10e1ef7b000b35219" target="_blank">Link</a> </p>
+								  </div>
+								</div>
+							  </div>
+						</div>
+						<br><br><br>
+						<div class="col-md-3 ">
+
+						</div>
+						<div class="col-md-4 col-sm-6 " >
+							<div class="flip-card">
+								<div class="flip-card-inner">
+								  <div class="flip-card-front">
+									<img src="images/cert4.png" alt="GCPWorkspace" style="width:300px;height:300px;">
+								  </div>
+								  <div class="flip-card-back">
+									<h1>Google Certified</h1> 
+									<p>Workspace Sales Credentials</p> 
+									<p><a class="btn btn-primary btn-learn" href="https://skillshop.exceedlms.com/student/award/zQhfKR9nw9p24NTGzLM5iiHM" target="_blank">Link</a> </p>
+								  </div>
+								</div>
+							  </div>
+						</div>
+						<br><br><br>
+						<div class="col-md-3 ">
+
+						</div>
+						<!-- <div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="flip-card">
+								<div class="flip-card-inner">
+								  <div class="flip-card-front">
+									<img src="images/gmle.png" alt="AZ900" style="width:300px;height:300px;">
+								  </div>
+								  <div class="flip-card-back">
+									<h1>Google Certified</h1> 
+									<p>Machine Learning Engineer</p> 
+									<p><a class="btn btn-primary btn-learn" href="" target="_blank">Link</a> </p>
+								  </div>
+								</div>
+							  </div>
+						</div> -->
+						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="flip-card">
+								<div class="flip-card-inner">
+								  <div class="flip-card-front">
+									<img src="images/az900.png" alt="AZ900" style="width:300px;height:300px;">
+								  </div>
+								  <div class="flip-card-back">
+									<h1>Microsoft Certified</h1> 
+									<p>Azure Fundamentals</p> 
+									<p><a class="btn btn-primary btn-learn" href="https://www.credly.com/badges/71e36595-4e47-4b91-9b68-a933ad7b5fee/whatsapp" target="_blank">Link</a> </p>
+								  </div>
+								</div>
+							  </div>
+						</div>
+
+						<div class="col-md-3 ">
+
+						</div>
+						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="flip-card">
+								<div class="flip-card-inner">
+								  <div class="flip-card-front">
+									<img src="images/tf.png" alt="TF" style="width:300px;height:300px;">
+								  </div>
+								  <div class="flip-card-back">
+									<h1>Hashicorp's Certified</h1> 
+									<p>Terraform - 002</p> 
+									<p><a class="btn btn-primary btn-learn" href="https://www.credly.com/badges/7e7db771-b036-49d0-85f2-79853f073f0f/public_url" target="_blank">Link</a> </p>
+								  </div>
+								</div>
+							  </div>
+						</div>
+						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
+							<div class="flip-card">
+								<div class="flip-card-inner">
+								  <div class="flip-card-front">
+									<img src="images/python.png" alt="AZ900" style="width:300px;height:300px;">
+								  </div>
+								  <div class="flip-card-back">
+									<h1>Python</h1> 
+									<p>Basics, ML and Visualization</p> 
+									<p>
+										<a class="btn btn-primary btn-learn" href="https://www.hackerrank.com/certificates/849d6f781bd1" target="_blank">Basics</a> <br>
+										<a class="btn btn-primary btn-learn" href="https://olympus1.mygreatlearning.com/course_certificate/YSUKWXYG" target="_blank">Machine Learning</a> <br>
+										<a class="btn btn-primary btn-learn" href="https://olympus1.mygreatlearning.com/course_certificate/IUIBSMBB" target="_blank">Data Visualization</a> <br>
+									</p>
+								  </div>
+								</div>
+							  </div>
+						</div>
+						
+
+					</div>
+					
+				</div>
+			</section> 
+
+			<section>
+				<div class="row">
+					<div class="col-md-3">
+
+					</div>
+					<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+						<span class="heading-meta">Know about</span>
+						<h2 class="ss-heading">My Publication</h2>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-md-3">
+							
+					</div>
+				<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+					<article class="cta">
+						<img src='images/pubs.png' alt='PUBS'>
+						<div class="cta__text-column">
+						  <h1>My Publication</h1>
+						  <p><h3><b>Impact of Data Science, Machine Learning & Artificial Intelligence on Humans</b></h3></p>
+						  <p>Introduction to Data Science and Machine Learning. Various classification models and when to use each. Types of Artificial Intelligence and Research of relation of Artificial Intelligence with humans.
+							<br>
+						<i>e-ISSN: 2278-0661,p-ISSN: 2278-8727, Volume 22, Issue 3, Ser. II (May - June 2020), PP 26-35</i></p>
+						  <a href="https://www.iosrjournals.org/iosr-jce/papers/Vol22-issue3/Series-2/E2203022635.pdf" target="_blank">Download / Read</a>
+						</div>
+					  </article>
+					  </div>
+				</div>
+			</section>
+
+			<section class="ss-contact " data-section="contact">
+				<div class="ss-narrow-content">
+				  <div class="row">
+					<div class="col-md-3">
+							
+						</div>
+					<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+					  <span class="heading-meta">Get in Touch</span>
+					  <h2 class="ss-heading">Contact</h2>
+					</div>
+				  </div>
+				  <div class="row">
+					<div class="col-md-4">
+
+					</div>
+					<div class="col-md-6">
+					  <div class="ss-feature ss-feature-sm animate-box" data-animate-effect="fadeInLeft">
+						<div class="ss-icon">
+						  <i class="icon-globe-outline"></i>
+						</div>
+						<div class="ss-text">
+						  <p><a href="mailto:shouryasoodofficial@gmail.com">shouryasoodib@gmail.com</a></p>
+						</div>
+					  </div>
+			  
+					  <div class="ss-feature ss-feature-sm animate-box" data-animate-effect="fadeInLeft">
+						<div class="ss-icon">
+						  <i class="icon-map"></i>
+						</div>
+						<div class="ss-text">
+						  <p>Sector - 16, Noida, UP, India [201307]</p>
+						</div>
+					  </div>
+			  
+					  <div class="ss-feature ss-feature-sm animate-box" data-animate-effect="fadeInLeft">
+						<div class="ss-icon">
+						  <i class="icon-phone"></i>
+						</div>
+						<div class="ss-text">
+						  <p><a href="tel:+917087733683">+91 70877-33683</a></p>
+						</div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+			  </section>
+			  
+			  
+
+		</div><!-- end:ss-main -->
+	</div><!-- end:container-wrap -->
+	</div><!-- end:ss-page -->
+	<!-- jQuery -->
+	<script src="js/jquery.min.js"></script>
+	<!-- jQuery Easing -->
+	<script src="js/jquery.easing.1.3.js"></script>
+	<!-- Bootstrap -->
+	<script src="js/bootstrap.min.js"></script>
+	<!-- Waypoints -->
+	<script src="js/jquery.waypoints.min.js"></script>
+	<!-- Flexslider -->
+	<script src="js/jquery.flexslider-min.js"></script>
+	<!-- Owl carousel -->
+	<script src="js/owl.carousel.min.js"></script>
+	<!-- Counters -->
+	<script src="js/jquery.countTo.js"></script>
+	<!-- MAIN JS -->
+	<script src="js/main.js"></script>
+	</body>
+</html>
+
